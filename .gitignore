@@ -1,0 +1,8 @@
+API/node_modules
+API/.env
+API/src/generated/prisma
+API/prisma/migrations
+
+discord_backend/.venv
+discord_backend/.env
+TESTING
